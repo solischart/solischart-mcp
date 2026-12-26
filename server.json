@@ -1,0 +1,14 @@
+{
+  "name": "com.solischart/solischart-mcp",
+  "description": "Zero-API-key deterministic MCP server with 13 local tools: True Solar Time BaZi, Zi Wei Dou Shu, Western Astrology, Human Design, Vedic Jyotish, Sukuyo 27 Mansions, Compatibility, Birth-Time Calibration, BZTI, Chinese Almanac & Tarot.",
+  "version": "1.0.0",
+  "homepage": "https://solischart.com/developers/bazi-mcp",
+  "packages": [
+    {
+      "registry_name": "npm",
+      "name": "solischart-mcp",
+      "version": "1.0.0",
+      "runtime_hint": "npx"
+    }
+  ]
+}

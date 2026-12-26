@@ -1,0 +1,58 @@
+{
+  "name": "solischart-mcp",
+  "version": "1.0.0",
+  "description": "Zero-API-key deterministic MCP server with 13 local astrology & metaphysics tools: True Solar Time BaZi, Zi Wei Dou Shu, Western Natal Chart, Human Design, Vedic Jyotish, Sukuyo 27 Mansions, Compatibility, Birth-Time Calibration, BZTI, Chinese Almanac & Tarot.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "solischart-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "server.json",
+    "glama.json",
+    "LICENSE"
+  ],
+  "homepage": "https://solischart.com/developers/bazi-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/solischart/solischart-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/solischart/solischart-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude-mcp",
+    "cursor-mcp",
+    "bazi",
+    "four-pillars",
+    "true-solar-time",
+    "zi-wei-dou-shu",
+    "western-astrology",
+    "human-design",
+    "vedic-astrology",
+    "jyotish",
+    "sukuyo",
+    "synastry",
+    "chinese-almanac",
+    "huangli",
+    "tarot"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node dist/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "iztro": "^2.5.0",
+    "lunar-typescript": "^1.8.6",
+    "shunshi-bazi-core": "^0.2.0"
+  }
+}
