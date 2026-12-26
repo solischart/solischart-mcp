@@ -1,6 +1,7 @@
 # solischart-mcp
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/solischart/solischart-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/solischart/solischart-mcp/actions/workflows/ci.yml)
 [![MCP 2024-11-05](https://img.shields.io/badge/MCP-2024--11--05-black.svg)](https://modelcontextprotocol.io)
 
 **Zero-API-key, local deterministic Model Context Protocol (MCP) server** powered by [SolisChart](https://solischart.com).
@@ -8,7 +9,7 @@
 Give **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, and local AI agents** 13 verifiable astronomical & calendrical calculation tools so LLMs never hallucinate solar terms, True Solar Time, Four Pillars, Zi Wei palaces, planetary longitudes, Human Design gates, or Lunar Almanac dates.
 
 - **100% Local & Private** — runs over stdio on your machine; birth data never leaves your device.
-- **Zero API Keys Required** — works out of the box with `npx -y solischart-mcp`.
+- **Zero API Keys Required** — runs directly via `npx -y github:solischart/solischart-mcp`.
 - **Calculate First, Interpret Second** — deterministic JSON facts from `shunshi-bazi-core`, `iztro`, `astronomy-engine`, and `lunar-typescript`.
 - **5-Locale Native Support** — `en`, `ja`, `ko`, `zh-hant`, and `zh-hans`.
 
@@ -23,7 +24,7 @@ Give **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, and local AI agents
   "mcpServers": {
     "solischart": {
       "command": "npx",
-      "args": ["-y", "solischart-mcp"]
+      "args": ["-y", "github:solischart/solischart-mcp"]
     }
   }
 }
@@ -32,7 +33,7 @@ Give **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, and local AI agents
 ### Claude Code CLI
 
 ```bash
-claude mcp add solischart -- npx -y solischart-mcp
+claude mcp add solischart -- npx -y github:solischart/solischart-mcp
 ```
 
 ---
