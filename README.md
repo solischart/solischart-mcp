@@ -3,6 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/solischart/solischart-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/solischart/solischart-mcp/actions/workflows/ci.yml)
 [![MCP 2024-11-05](https://img.shields.io/badge/MCP-2024--11--05-black.svg)](https://modelcontextprotocol.io)
+[![Glama MCP Server](https://glama.ai/mcp/servers/solischart/solischart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/solischart/solischart-mcp)
+
+> **Verifiable Benchmarks & Public Sample:** [16 Boundary Benchmarks & Methodology](https://solischart.com/editorial-methodology#benchmarks) · [Full Public Sample Report](https://solischart.com/sample-report) · [Developer Docs](https://solischart.com/developers/bazi-mcp)
 
 **Zero-API-key, local deterministic Model Context Protocol (MCP) server** powered by [SolisChart](https://solischart.com).
 
